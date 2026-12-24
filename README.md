@@ -10,7 +10,9 @@
 
 　　　　 art cred. [candyje11yfish](https://x.com/candyje11yfish), [ssolnyh](https://x.com/ssolnyh)
 
-　　pls c*h && w2i　　i like majorkill a normal amount... 　 19yo　<16 iwc
+　　pls c*h && w2i　　i like majorkill 
+  <br>
+ 　 a normal amount... 　　19yo　<16 iwc
 
 <br>
 <br>
