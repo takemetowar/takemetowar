@@ -1,5 +1,25 @@
-wip
+<img src="https://i.postimg.cc/GpNy2RJq/Untitled896-20261224193900.png" align="left">     
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
-i really like majorkill
+　　　　 art cred. [candyje11yfish](https://x.com/candyje11yfish) * [ssolnyh](https://x.com/ssolnyh)
 
-![](https://i.postimg.cc/6qkzgTnq/HXt5OD8XIAAUQE9.jpg)
+　　pls c*h && w2i　　i like majorkill a normal amount
+
+<br>
+<br>
+<br>
+
+　　　　 hi oomfs :^D
+     
+　[blur <3](https://github.com/flairforthedramatic)　[silver](https://github.com/infugue)　[zan](https://github.com/lronmary)　[seb](https://github.com/tainted-soul)　
+<br>
+　　　[gri](https://github.com/grian1)　[bitto](https://github.com/witherduo)　[alexander](https://github.com/brdsongs)
+<br>
+　　　　　　if you want to be added just ask!
