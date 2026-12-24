@@ -16,7 +16,7 @@
 <br>
 <br>
 
-　　　　 hi oomfs :^D
+　　　　 hi oomfs :^D (and partner hiii blurr hehe)
      
 　[blur <3](https://github.com/flairforthedramatic)　[silver](https://github.com/infugue)　[zan](https://github.com/lronmary)　[seb](https://github.com/tainted-soul)　
 <br>
