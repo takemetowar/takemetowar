@@ -8,7 +8,7 @@
 <br>
 <br>
 
-　　　　 art cred. [candyje11yfish](https://x.com/candyje11yfish) * [ssolnyh](https://x.com/ssolnyh)
+　　　　 art cred. [candyje11yfish](https://x.com/candyje11yfish), [ssolnyh](https://x.com/ssolnyh)
 
 　　pls c*h && w2i　　i like majorkill a normal amount
 
