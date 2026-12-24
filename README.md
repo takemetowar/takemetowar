@@ -22,6 +22,6 @@
      
 　[blur <3](https://github.com/flairforthedramatic)　[silver](https://github.com/infugue)　[zan](https://github.com/lronmary)　[seb](https://github.com/tainted-soul)　
 <br>
-　　　[gri](https://github.com/grian1)　[bitto](https://github.com/witherduo)　[alexander](https://github.com/brdsongs)
+　　　　　　　[gri](https://github.com/grian1)　[bitto](https://github.com/witherduo)　[alexander](https://github.com/brdsongs)
 <br>
 　　　　　　if you want to be added just ask!
